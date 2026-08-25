@@ -1,8 +1,8 @@
 # Orbit — Política de privacidad
 
-PRIVACY-es.md → [English](https://ericrogerstechnology.com/Orbit/PRIVACY.html)
+[English](https://ericrogerstechnology.com/Orbit/PRIVACY.html)
 
-**Última actualización: 21 de julio de 2026**
+**Última actualización: 25 de agosto de 2026**
 
 Orbit (en la App Store aparece como **Orbit Dashboard**) es una app independiente de
 panel personal. Esta política explica qué hace y qué no hace la app con tu información.
@@ -46,14 +46,21 @@ ellas:
 - **Salud** — actividad, sueño, entrenamientos y otras métricas que actives
   individualmente, leídas de Apple Salud. Cada métrica está desactivada hasta que la
   enciendes. Orbit las lee para mostrarlas; no escribe tus datos de salud en ningún lugar
-  fuera del dispositivo.
+  fuera del dispositivo, y **nunca usa tus datos de salud con fines publicitarios o de
+  marketing, ni los comparte ni los vende**.
+- **Datos financieros (FinanceKit)** — si activas el módulo de Finanzas, Orbit lee
+  información de cuentas y transacciones (como Apple Card, Apple Cash y Wallet) desde
+  FinanceKit de Apple, en tu dispositivo, solo para mostrar tus saldos y funciones de
+  dinero. Se muestra únicamente en tu dispositivo, nunca se usa con fines publicitarios y
+  nunca se comparte ni se vende.
 - **Contactos** — se leen en vivo de tu agenda para la sección Personas, los cumpleaños y
   los avisos para retomar contacto. Orbit no copia tu agenda en su propio almacenamiento.
 - **Fotos** — se muestran en tu Cronología, y se guardan en tu fototeca solo cuando lo
   pides.
+- **Cámara** — solo cuando eliges escanear un documento o folleto en una captura.
 - **Ubicación** — solo "Mientras se usa la app", y solo para el tiempo. Ver más abajo.
 - **Micrófono y reconocimiento de voz** — solo mientras dictas una captura. Ver más abajo.
-- **HomeKit y Apple Music** — se leen solo si usas esos módulos.
+- **HomeKit** — se lee solo si usas el módulo de Casa.
 
 Todo esto se queda en tu dispositivo. Orbit lo muestra; no lo transmite.
 

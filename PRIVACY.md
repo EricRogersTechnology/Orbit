@@ -1,8 +1,8 @@
 # Orbit — Privacy Policy
 
-PRIVACY.md → [Español](https://ericrogerstechnology.com/Orbit/PRIVACY-es.html)
+[Español](https://ericrogerstechnology.com/Orbit/PRIVACY-es.html)
 
-**Last updated: July 21, 2026**
+**Last updated: August 25, 2026**
 
 Orbit (listed on the App Store as **Orbit Dashboard**) is an independent life-dashboard
 app. This policy explains what the app does and does not do with your information. The
@@ -43,14 +43,20 @@ Each of these is **opt-in** — Orbit asks first, and works without any of them:
   These come from Apple's own Calendar and Reminders databases on your device.
 - **Health** — activity, sleep, workouts and other metrics you individually enable, read
   from Apple Health. Every metric is off until you turn it on. Orbit reads these for
-  display; it does not write your health data anywhere off-device.
+  display; it does not write your health data anywhere off-device, and it **never uses your
+  Health data for advertising or marketing, and never shares or sells it**.
+- **Financial data (FinanceKit)** — if you enable the Finance module, Orbit reads account
+  and transaction information (such as Apple Card, Apple Cash and Wallet) from Apple's
+  FinanceKit on your device, only to show your balances and money features. It is displayed
+  on your device only, never used for advertising, and never shared or sold.
 - **Contacts** — read live from your address book for the People section, birthdays and
   reconnect nudges. Orbit does not copy your address book into its own storage.
 - **Photos** — shown on your Timeline, and saved to your library only when you ask.
+- **Camera** — only when you choose to scan a document or flyer into a capture.
 - **Location** — "When In Use" only, and only for weather. See below.
 - **Microphone and speech recognition** — only while you are dictating a capture. See
   below.
-- **HomeKit and Apple Music** — read only if you use those modules.
+- **HomeKit** — read only if you use the Home module.
 
 These stay on your device. Orbit displays them; it does not transmit them.
 
