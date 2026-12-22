@@ -2,7 +2,7 @@
 
 [Español](https://ericrogerstechnology.com/Orbit/PRIVACY-es.html)
 
-**Last updated: August 25, 2026**
+**Last updated: December 22, 2026**
 
 Orbit (listed on the App Store as **Orbit Dashboard**) is an independent life-dashboard
 app. This policy explains what the app does and does not do with your information. The
@@ -10,8 +10,9 @@ short version: **Orbit has no account, no ads, and no analytics. The developer o
 no servers and never receives your data.**
 
 Orbit reaches into a lot of your personal information — calendar, reminders, health,
-mail, contacts, photos, location. All of it is read on your device, for display on your
-dashboard. None of it is sent to the developer.
+mail, contacts, photos, location. It is used on your devices, for your dashboard, and
+some of it is saved in your own private iCloud, as described below. None of it is sent
+to the developer.
 
 ---
 
@@ -23,8 +24,9 @@ backend. There is no server of the developer's anywhere in the picture.
 
 ## Where your data lives
 
-What you create in Orbit — captures, notes, tasks, projects, journal entries, routines,
-settings and dashboard layout — is stored:
+What you create or import in Orbit — captures, notes, tasks, projects, journal entries,
+people, Health Records, saved links and documents, settings and dashboard layout — is
+stored:
 
 - **On your device**, and
 - **In your own private iCloud** (Apple CloudKit private database and iCloud
@@ -41,33 +43,44 @@ Each of these is **opt-in** — Orbit asks first, and works without any of them:
 
 - **Calendar and Reminders** — read, and written when you add or complete something.
   These come from Apple's own Calendar and Reminders databases on your device.
-- **Health** — activity, sleep, workouts and other metrics you individually enable, read
-  from Apple Health. Every metric is off until you turn it on. Orbit reads these for
-  display; it does not write your health data anywhere off-device, and it **never uses your
-  Health data for advertising or marketing, and never shares or sells it**.
-- **Financial data (FinanceKit)** — if you enable the Finance module, Orbit reads account
-  and transaction information (such as Apple Card, Apple Cash and Wallet) from Apple's
-  FinanceKit on your device, only to show your balances and money features. It is displayed
-  on your device only, never used for advertising, and never shared or sold.
-- **Contacts** — read live from your address book for the People section, birthdays and
-  reconnect nudges. Orbit does not copy your address book into its own storage.
-- **Photos** — shown on your Timeline, and saved to your library only when you ask.
-- **Camera** — only when you choose to scan a document or flyer into a capture.
-- **Location** — "When In Use" only, and only for weather. See below.
-- **Microphone and speech recognition** — only while you are dictating a capture. See
+- **Apple Health** — activity, sleep, workouts and other metrics, read from Apple Health to
+  show your Health page, widgets and Watch app. A few basics (steps, active energy,
+  exercise, stand, sleep and resting heart rate) show once you allow access; every other
+  metric stays off until you turn it on. Orbit does not write to Apple Health.
+- **Health Records** — an organizer for medications, labs, symptoms, conditions,
+  vaccinations, appointments and documents. It holds what you type or scan, and, on iPhone
+  and iPad, what you choose to bring in with **Import from Apple Health** (lab results,
+  medications, immunizations, conditions and allergies from your providers). Orbit reads
+  those only when you tap Import. Health Records are saved on your device and sync through
+  **your own private iCloud**. If you choose **Share Health Records**, Orbit makes an
+  encrypted copy for the person you pick, with a separate code to open it.
+- **Contacts** — if you connect Contacts, Orbit **copies** each contact's name, phone number,
+  email, company, birthday and other dates into its People section, so it can show birthdays
+  and reconnect nudges and keep your own notes with each person. That copy is saved on your
+  device, syncs through your own private iCloud, and updates when your address book
+  changes. You can delete people from Orbit at any time.
+- **Photos** — shown in Photos and on your Timeline. Your library is changed only when you
+  ask, for example to save, favorite or delete a photo.
+- **Camera** — only when you choose to scan or photograph something.
+- **Location** — "When In Use" only, for weather. See below.
+- **Microphone and speech recognition** — only while you are dictating or recording. See
   below.
-- **HomeKit** — read only if you use the Home module.
 
-These stay on your device. Orbit displays them; it does not transmit them.
+Orbit **never uses your health information for advertising or marketing, and never sells
+it**. Nothing in this list is sent to the developer.
 
 ## Location (used only for weather)
 
 If you use Weather, Orbit asks for **"When In Use"** location access to show local
-conditions. Your coordinates are sent to the weather provider to fetch a forecast, and
-are **not stored, not linked to your identity, and never used for advertising or
-tracking**. The provider is **Open-Meteo** (`open-meteo.com`); the request contains only
-a latitude and longitude. If you never use Weather, the app does not request your
-location.
+conditions. A latitude and longitude are sent to the weather provider, **Open-Meteo**
+(`open-meteo.com`), to fetch a forecast. On iPhone, iPad and Mac they are first rounded to
+about 1 km (0.6 miles); the Apple Watch app sends the location the watch reports. Nothing
+that identifies you is sent with them, and they are never used for advertising or tracking.
+Apple's Maps service turns the location into a place name.
+
+Orbit keeps the **last rounded location on your device**, so it can check for weather alerts
+when the app isn't open. It is not synced, and each new forecast replaces it. If you never
+use Weather, the app does not request your location.
 
 ## Dictation and on-device intelligence
 
@@ -75,9 +88,9 @@ Capture can parse what you type or dictate into a task, note, idea, quote, or pe
 That parsing happens **on your device** using Apple's on-device models.
 
 **Speech-to-text is different and worth being clear about.** Orbit uses Apple's Speech
-framework to turn your dictation into text. Depending on your device, language, and
-iOS version, Apple may perform that recognition on Apple's servers rather than on the
-device. That step is Apple's, governed by
+framework to turn dictation and recordings into text. Orbit asks for this to happen on your
+device whenever your device and language support it. When they don't, Apple may perform the
+recognition on Apple's servers. That step is Apple's, governed by
 [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) — the developer never
 receives your audio or the transcript. If you would rather nothing leave the device,
 type your captures instead of dictating them.
@@ -85,44 +98,56 @@ type your captures instead of dictating them.
 ## Mail
 
 If you connect email accounts, Orbit talks **directly from your device to your mail
-provider** over IMAP/SMTP. There is no mail server of the developer's in between, and
-your mail is never copied anywhere else.
+provider** over IMAP/SMTP. There is no mail server of the developer's in between.
 
-**Your mail passwords are stored in the iOS Keychain** — not in a settings file, not in
-iCloud documents, and not anywhere the developer can read. For providers that require
-them (such as Gmail), use an app-specific password.
+**Your mail passwords are stored in the Keychain** — not in a settings file, and not
+anywhere the developer can read. If you use iCloud Keychain, Apple syncs them, end-to-end
+encrypted, to your own devices. For providers that require them (such as Gmail), use an
+app-specific password.
+
+Messages can include images that load from the sender's servers when you open them, as in
+other mail apps. If you tap Unsubscribe, Orbit sends the request to that mailing list.
 
 Deliveries and travel details are recognised by reading mail **you already have**, on
 your device — matching sender domains and tracking numbers. Orbit does **not** contact
 carriers, airlines, or booking sites to do it.
 
-## Other services you can connect
+## Other services
 
-All optional, all off until you connect them, and each talks directly from your device:
+Each of these is used only when you use the feature, and each talks directly from your
+device:
 
-- **News / RSS** — feeds you add, and **Feedly** (`feedly.com`) if you connect an account.
-- **Stocks** — quote data from Yahoo Finance (`query1.finance.yahoo.com`) for the symbols
-  on your watchlist.
+- **News / RSS** — the feeds you add, and the articles and images in them. When you search
+  for feeds, your search words go to **Feedly** (`feedly.com`). No Feedly account is used.
+- **Stocks** — quotes and symbol search from Yahoo Finance (`query1.finance.yahoo.com`).
+- **Gas prices** — if you enter a ZIP code in the Auto section, Orbit asks **AAA**
+  (`gasprices.aaa.com`) for your state's average. Only the state is sent, never the ZIP code.
+- **Knowledge** — when you save a link, Orbit fetches that page from its website. For a
+  YouTube link it fetches the video's captions from YouTube, and for a podcast link the
+  episode's audio. The text is saved in Orbit, and questions about it are answered on your
+  device.
 - **App Store Connect sales** — if you ship apps, Orbit reads your own sales reports from
-  `api.appstoreconnect.apple.com` using an API key **you** create and paste in. The key
-  is stored in your Keychain.
-- **Ring** — if you connect a Ring account for the Garage/Home module.
+  `api.appstoreconnect.apple.com` using an API key **you** create and paste in. The key is
+  stored in your Keychain. App names and icons come from Apple's App Store.
+- **Maps** — when you search for a place, the search goes to Apple's Maps service.
 
-Credentials for these live in your Keychain. The developer receives nothing from any of
-them.
+Like any website, these services can see your device's network (IP) address when it
+connects. Their own privacy policies apply. The developer receives nothing from any of them.
 
 ## Network connections the app makes
 
 To summarise, Orbit contacts:
 
-1. **Apple iCloud** — to sync your own data across your own devices.
-2. **Your mail provider** — directly, only if you connect an account.
+1. **Apple** — iCloud to sync your own data across your own devices, plus Maps, the App
+   Store and, when needed, speech recognition.
+2. **Your mail provider** — directly, only if you connect an account, along with images and
+   unsubscribe links in your messages.
 3. **Open-Meteo** — for weather, only if you use it.
-4. **Yahoo Finance, Feedly, App Store Connect, Ring** — only if you connect or use them.
-5. **RSS feeds you have added.**
+4. **Yahoo Finance, AAA, Feedly and App Store Connect** — only if you use those features.
+5. **RSS feeds you have added, and links you save to Knowledge.**
 
-There are no other network connections, and no data is sent to the developer or to any
-advertiser.
+Links you tap open in your browser or another app. No data is sent to the developer or to
+any advertiser.
 
 ## Face ID
 
@@ -134,7 +159,9 @@ data**, only a yes-or-no answer from the system.
 
 Orbit takes automatic snapshots and can export your data to a file that you control.
 Those files are created on your device and go wherever you choose to put them — the
-developer never receives them.
+developer never receives them. A backup can include your Health Records, photos and
+documents, and **it is not encrypted**, so keep it somewhere safe. Passwords are never
+included.
 
 ## In-app purchases
 
