@@ -58,10 +58,12 @@ Each of these is **opt-in** — Orbit asks first, and works without any of them:
   iCloud. That copy stays there until you remove it in **Settings → Health data → Remove
   Health Records from iCloud**. If you choose **Share Health Records**, Orbit makes an
   encrypted copy for the person you pick, with a separate code to open it.
-- **Contacts** — if you connect Contacts, Orbit **copies** each contact's name, phone number,
-  email, company, birthday and other dates into its People section, so it can show birthdays
-  and reconnect nudges and keep your own notes with each person. That copy is saved on your
-  device, syncs through your own private iCloud, and updates when your address book
+- **Contacts** — if you connect Contacts, you choose which contacts Orbit **copies** into its
+  People section: only the ones you pick, or everyone. A copy holds the contact's name, phone
+  number, email, company, birthday and other dates, so Orbit can show birthdays and reconnect
+  nudges and keep your own notes with each person. If an earlier version of Orbit already
+  copied everyone, that continues until you change it in **Settings → Contacts**. Copies are
+  saved on your device, sync through your own private iCloud, and update when your address book
   changes. You can delete people from Orbit at any time.
 - **Photos** — shown in Photos and on your Timeline. Your library is changed only when you
   ask, for example to save, favorite or delete a photo.

@@ -61,11 +61,13 @@ ellas:
   privado. Esa copia sigue ahí hasta que la quites en **Ajustes → Datos de salud → Quitar el
   Historial de salud de iCloud**. Si eliges **Compartir historial médico**, Orbit crea una copia
   cifrada para la persona que elijas, con un código aparte para abrirla.
-- **Contactos** — si conectas Contactos, Orbit **copia** el nombre, teléfono, correo,
-  empresa, cumpleaños y otras fechas de cada contacto en su sección Personas, para mostrar
-  cumpleaños y avisos para retomar contacto y guardar tus propias notas sobre cada persona.
-  Esa copia se guarda en tu dispositivo, se sincroniza mediante tu propio iCloud privado y
-  se actualiza cuando cambia tu agenda. Puedes eliminar personas de Orbit cuando quieras.
+- **Contactos** — si conectas Contactos, tú eliges qué contactos **copia** Orbit en su
+  sección Personas: solo los que elijas, o todos. Cada copia guarda el nombre, teléfono,
+  correo, empresa, cumpleaños y otras fechas del contacto, para mostrar cumpleaños y avisos
+  para retomar contacto y guardar tus propias notas sobre cada persona. Si una versión
+  anterior de Orbit ya copió a todos, eso continúa hasta que lo cambies en **Ajustes →
+  Contactos**. Las copias se guardan en tu dispositivo, se sincronizan mediante tu propio
+  iCloud privado y se actualizan cuando cambia tu agenda. Puedes eliminar personas de Orbit cuando quieras.
 - **Fotos** — se muestran en Fotos y en tu Cronología. Tu fototeca cambia solo cuando lo
   pides, por ejemplo para guardar, marcar como favorita o eliminar una foto.
 - **Cámara** — solo cuando eliges escanear o fotografiar algo.
