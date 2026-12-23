@@ -25,13 +25,15 @@ operado por el desarrollador. No hay ningún servidor del desarrollador en todo 
 ## Dónde viven tus datos
 
 Lo que creas o importas en Orbit (capturas, notas, tareas, proyectos, entradas de diario,
-personas, Historial de salud, enlaces y documentos guardados, ajustes y el diseño del
-panel) se guarda:
+personas, enlaces y documentos guardados, ajustes y el diseño del panel) se guarda:
 
 - **En tu dispositivo**, y
 - **En tu propio iCloud privado** (base de datos privada de Apple CloudKit y
   almacenamiento de clave-valor de iCloud), para que se sincronice entre tu iPhone,
   iPad, Mac, Apple TV y Apple Watch.
+
+**El Historial de salud es distinto: se queda solo en tu dispositivo** y no se sincroniza.
+Consulta "Historial de salud" más abajo.
 
 La sincronización con iCloud usa **tu** cuenta de Apple y la infraestructura de Apple.
 Se rige por la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/).
@@ -54,8 +56,10 @@ ellas:
   vacunas, citas y documentos. Contiene lo que escribes o escaneas y, en el iPhone y el
   iPad, lo que decides traer con **Importar desde Apple Salud** (análisis, medicamentos,
   vacunas, afecciones y alergias de tus proveedores). Orbit los lee solo cuando tocas
-  Importar. El Historial de salud se guarda en tu dispositivo y se sincroniza mediante **tu
-  propio iCloud privado**. Si eliges **Compartir historial médico**, Orbit crea una copia
+  Importar. El Historial de salud se guarda **solo en tu dispositivo**; Orbit no lo pone en
+  iCloud. Las versiones anteriores de Orbit lo sincronizaban mediante tu propio iCloud
+  privado. Esa copia sigue ahí hasta que la quites en **Ajustes → Datos de salud → Quitar el
+  Historial de salud de iCloud**. Si eliges **Compartir historial médico**, Orbit crea una copia
   cifrada para la persona que elijas, con un código aparte para abrirla.
 - **Contactos** — si conectas Contactos, Orbit **copia** el nombre, teléfono, correo,
   empresa, cumpleaños y otras fechas de cada contacto en su sección Personas, para mostrar

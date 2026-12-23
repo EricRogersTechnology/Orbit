@@ -25,13 +25,15 @@ backend. There is no server of the developer's anywhere in the picture.
 ## Where your data lives
 
 What you create or import in Orbit — captures, notes, tasks, projects, journal entries,
-people, Health Records, saved links and documents, settings and dashboard layout — is
-stored:
+people, saved links and documents, settings and dashboard layout — is stored:
 
 - **On your device**, and
 - **In your own private iCloud** (Apple CloudKit private database and iCloud
   Key-Value Storage), so it can sync across your iPhone, iPad, Mac, Apple TV, and
   Apple Watch.
+
+**Health Records are different: they stay on your device only** and do not sync. See
+"Health Records" below.
 
 iCloud sync uses **your** Apple Account and Apple's infrastructure. It is governed by
 [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The developer has no
@@ -51,8 +53,10 @@ Each of these is **opt-in** — Orbit asks first, and works without any of them:
   vaccinations, appointments and documents. It holds what you type or scan, and, on iPhone
   and iPad, what you choose to bring in with **Import from Apple Health** (lab results,
   medications, immunizations, conditions and allergies from your providers). Orbit reads
-  those only when you tap Import. Health Records are saved on your device and sync through
-  **your own private iCloud**. If you choose **Share Health Records**, Orbit makes an
+  those only when you tap Import. Health Records are saved on **your device only**; Orbit does
+  not put them in iCloud. Earlier versions of Orbit synced them through your own private
+  iCloud. That copy stays there until you remove it in **Settings → Health data → Remove
+  Health Records from iCloud**. If you choose **Share Health Records**, Orbit makes an
   encrypted copy for the person you pick, with a separate code to open it.
 - **Contacts** — if you connect Contacts, Orbit **copies** each contact's name, phone number,
   email, company, birthday and other dates into its People section, so it can show birthdays
