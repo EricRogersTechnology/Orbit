@@ -140,6 +140,19 @@ device:
 Like any website, these services can see your device's network (IP) address when it
 connects. Their own privacy policies apply. The developer receives nothing from any of them.
 
+## Day One
+
+If you use the Day One app, you can send notes or a daily journal draft from Orbit to it.
+**Nothing is sent until you tap Send to Day One.** Orbit then hands the text you reviewed to
+the Day One app on your device. A journal draft can include your own words, calendar events,
+finished reminders, routines, people, countdowns, trips, notes and the weather, and you can
+switch off any of them. Journal drafts never include information from Apple Health, Health
+Records, money or mail.
+
+What Day One does with an entry, including syncing it, is covered by
+[Day One's privacy policy](https://dayoneapp.com/privacy-policy/). Drafts you haven't sent
+stay on your device, are not synced, and are deleted after about 7 days.
+
 ## Network connections the app makes
 
 To summarise, Orbit contacts:
