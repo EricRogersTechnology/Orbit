@@ -144,9 +144,10 @@ connects. Their own privacy policies apply. The developer receives nothing from 
 
 You can send a journal entry drafted in Orbit to **Day One** or to **Apple's Journal**, and
 send notes to Day One. **Nothing is sent until you tap Send.** Orbit then hands the text you
-reviewed, and up to two pictures if you chose them, to that app on your device: directly for
+reviewed, and any photos or Orbit pictures you picked, to that app on your device: directly for
 Day One, or through the share sheet for Apple's Journal. Pictures for Day One go through your
-device's clipboard.
+device's clipboard. Your photos from the day are shown in a draft only if you allow access to
+Photos, and only the ones you pick are sent.
 
 You choose what a draft includes and can switch off any line before you send. It can include
 your own words, calendar events, finished reminders, people, trips, notes, projects,

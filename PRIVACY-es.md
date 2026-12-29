@@ -155,9 +155,10 @@ desarrollador no recibe nada de ninguno de ellos.
 
 Puedes enviar una entrada preparada en Orbit a **Day One** o a la app **Diario** de Apple, y
 enviar notas a Day One. **No se envía nada hasta que tocas Enviar.** Orbit entrega entonces el
-texto que revisaste, y hasta dos imágenes si las elegiste, a esa app en tu dispositivo:
+texto que revisaste, y las fotos o imágenes de Orbit que elegiste, a esa app en tu dispositivo:
 directamente en el caso de Day One, o mediante la hoja para compartir en el caso de Diario.
-Las imágenes para Day One pasan por el portapapeles de tu dispositivo.
+Las imágenes para Day One pasan por el portapapeles de tu dispositivo. Tus fotos del
+día aparecen en un borrador solo si permites el acceso a Fotos, y solo se envían las que elijas.
 
 Tú eliges qué incluye un borrador y puedes desactivar cualquier línea antes de enviarlo. Puede
 incluir tus propias palabras, eventos del calendario, recordatorios terminados, personas,
