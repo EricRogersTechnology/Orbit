@@ -2,7 +2,7 @@
 
 [English](https://ericrogerstechnology.com/Orbit/PRIVACY.html)
 
-**Última actualización: 22 de diciembre de 2026**
+**Última actualización: 28 de diciembre de 2026**
 
 Orbit (en la App Store aparece como **Orbit Dashboard**) es una app independiente de
 panel personal. Esta política explica qué hace y qué no hace la app con tu información.
@@ -150,6 +150,20 @@ tu dispositivo:
 Como cualquier sitio web, estos servicios pueden ver la dirección de red (IP) de tu
 dispositivo cuando se conecta. Se aplican sus propias políticas de privacidad. El
 desarrollador no recibe nada de ninguno de ellos.
+
+## Day One
+
+Si usas la app Day One, puedes enviarle notas o un borrador de tu diario desde Orbit.
+**No se envía nada hasta que tocas Enviar a Day One.** Orbit entrega entonces el texto que
+revisaste a la app Day One en tu dispositivo. Un borrador puede incluir tus propias palabras,
+eventos del calendario, recordatorios terminados, rutinas, personas, cuentas regresivas,
+viajes, notas y el tiempo, y puedes desactivar cualquiera de ellos. Los borradores nunca
+incluyen información de Apple Salud, del Historial de salud, de dinero ni de correo.
+
+Lo que Day One hace con una entrada, incluida la sincronización, se rige por la
+[política de privacidad de Day One](https://dayoneapp.com/privacy-policy/). Los borradores
+que no has enviado se quedan en tu dispositivo, no se sincronizan y se eliminan al cabo de
+unos 7 días.
 
 ## Conexiones de red que hace la app
 
