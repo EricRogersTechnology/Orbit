@@ -140,18 +140,30 @@ device:
 Like any website, these services can see your device's network (IP) address when it
 connects. Their own privacy policies apply. The developer receives nothing from any of them.
 
-## Day One
+## Day One and Apple's Journal
 
-If you use the Day One app, you can send notes or a daily journal draft from Orbit to it.
-**Nothing is sent until you tap Send to Day One.** Orbit then hands the text you reviewed to
-the Day One app on your device. A journal draft can include your own words, calendar events,
-finished reminders, routines, people, countdowns, trips, notes and the weather, and you can
-switch off any of them. Journal drafts never include information from Apple Health, Health
-Records, money or mail.
+You can send a journal entry drafted in Orbit to **Day One** or to **Apple's Journal**, and
+send notes to Day One. **Nothing is sent until you tap Send.** Orbit then hands the text you
+reviewed, and any photos or Orbit pictures you picked, to that app on your device: directly for
+Day One, or through the share sheet for Apple's Journal. Pictures for Day One go through your
+device's clipboard. Your photos from the day are shown in a draft only if you allow access to
+Photos, and only the ones you pick are sent.
 
-What Day One does with an entry, including syncing it, is covered by
-[Day One's privacy policy](https://dayoneapp.com/privacy-policy/). Drafts you haven't sent
-stay on your device, are not synced, and are deleted after about 7 days.
+You choose what a draft includes and can switch off any line before you send. It can include
+your own words, calendar events, finished reminders, people, trips, notes, projects,
+countdowns, the weather, news and your Orbit briefing. **Health information, mail, app sales,
+stocks, pay and retirement details are left out unless you turn them on.** If you do, a draft
+can show what you chose from Apple Health, and medication names only if you turn those on too.
+Orbit shares health information this way only at your request, and never for advertising.
+
+The titles and notes Orbit suggests are written **on your device**. Apple Intelligence, where it is
+available, helps choose a title. The text of
+your day is not sent to the developer or to an AI service.
+
+What the journal app does with an entry, including syncing it, is covered by
+[Day One's privacy policy](https://dayoneapp.com/privacy-policy/) or
+[Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Drafts stay on your device,
+are not synced, and are deleted after about 7 days.
 
 ## Network connections the app makes
 

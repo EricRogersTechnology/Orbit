@@ -151,19 +151,31 @@ Como cualquier sitio web, estos servicios pueden ver la dirección de red (IP) d
 dispositivo cuando se conecta. Se aplican sus propias políticas de privacidad. El
 desarrollador no recibe nada de ninguno de ellos.
 
-## Day One
+## Day One y Diario de Apple
 
-Si usas la app Day One, puedes enviarle notas o un borrador de tu diario desde Orbit.
-**No se envía nada hasta que tocas Enviar a Day One.** Orbit entrega entonces el texto que
-revisaste a la app Day One en tu dispositivo. Un borrador puede incluir tus propias palabras,
-eventos del calendario, recordatorios terminados, rutinas, personas, cuentas regresivas,
-viajes, notas y el tiempo, y puedes desactivar cualquiera de ellos. Los borradores nunca
-incluyen información de Apple Salud, del Historial de salud, de dinero ni de correo.
+Puedes enviar una entrada preparada en Orbit a **Day One** o a la app **Diario** de Apple, y
+enviar notas a Day One. **No se envía nada hasta que tocas Enviar.** Orbit entrega entonces el
+texto que revisaste, y las fotos o imágenes de Orbit que elegiste, a esa app en tu dispositivo:
+directamente en el caso de Day One, o mediante la hoja para compartir en el caso de Diario.
+Las imágenes para Day One pasan por el portapapeles de tu dispositivo. Tus fotos del
+día aparecen en un borrador solo si permites el acceso a Fotos, y solo se envían las que elijas.
 
-Lo que Day One hace con una entrada, incluida la sincronización, se rige por la
-[política de privacidad de Day One](https://dayoneapp.com/privacy-policy/). Los borradores
-que no has enviado se quedan en tu dispositivo, no se sincronizan y se eliminan al cabo de
-unos 7 días.
+Tú eliges qué incluye un borrador y puedes desactivar cualquier línea antes de enviarlo. Puede
+incluir tus propias palabras, eventos del calendario, recordatorios terminados, personas,
+viajes, notas, proyectos, cuentas regresivas, el tiempo, noticias y tu resumen de Orbit. **La
+información de salud, el correo, las ventas de apps, la bolsa, el salario y la jubilación
+quedan fuera a menos que los actives.** Si lo haces, un borrador puede mostrar lo que elegiste
+de Apple Salud, y los nombres de medicamentos solo si también los activas. Orbit comparte
+información de salud de esta forma solo cuando tú lo pides, y nunca con fines publicitarios.
+
+Los títulos y las notas que sugiere Orbit se escriben **en tu dispositivo**. Apple
+Intelligence, cuando está disponible, ayuda a elegir el título. El texto
+de tu día no se envía al desarrollador ni a ningún servicio de IA.
+
+Lo que la app de diario hace con una entrada, incluida la sincronización, se rige por la
+[política de privacidad de Day One](https://dayoneapp.com/privacy-policy/) o la
+[Política de Privacidad de Apple](https://www.apple.com/legal/privacy/). Los borradores se
+quedan en tu dispositivo, no se sincronizan y se eliminan al cabo de unos 7 días.
 
 ## Conexiones de red que hace la app
 
