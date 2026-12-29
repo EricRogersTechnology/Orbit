@@ -168,8 +168,8 @@ quedan fuera a menos que los actives.** Si lo haces, un borrador puede mostrar l
 de Apple Salud, y los nombres de medicamentos solo si también los activas. Orbit comparte
 información de salud de esta forma solo cuando tú lo pides, y nunca con fines publicitarios.
 
-Los títulos y las notas que sugiere Orbit se escriben **en tu dispositivo**, con Apple
-Intelligence cuando está disponible. El texto
+Los títulos y las notas que sugiere Orbit se escriben **en tu dispositivo**. Apple
+Intelligence, cuando está disponible, ayuda a elegir el título. El texto
 de tu día no se envía al desarrollador ni a ningún servicio de IA.
 
 Lo que la app de diario hace con una entrada, incluida la sincronización, se rige por la

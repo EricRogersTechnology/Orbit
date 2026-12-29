@@ -156,8 +156,8 @@ stocks, pay and retirement details are left out unless you turn them on.** If yo
 can show what you chose from Apple Health, and medication names only if you turn those on too.
 Orbit shares health information this way only at your request, and never for advertising.
 
-The titles and notes Orbit suggests are written **on your device**, with Apple Intelligence where
-it's available. The text of
+The titles and notes Orbit suggests are written **on your device**. Apple Intelligence, where it is
+available, helps choose a title. The text of
 your day is not sent to the developer or to an AI service.
 
 What the journal app does with an entry, including syncing it, is covered by
