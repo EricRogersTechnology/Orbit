@@ -2,7 +2,7 @@
 
 [Español](https://ericrogerstechnology.com/Orbit/PRIVACY-es.html)
 
-**Last updated: December 22, 2026**
+**Last updated: December 28, 2026**
 
 Orbit (listed on the App Store as **Orbit Dashboard**) is an independent life-dashboard
 app. This policy explains what the app does and does not do with your information. The

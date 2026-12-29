@@ -2,7 +2,7 @@
 
 [English](https://ericrogerstechnology.com/Orbit/PRIVACY.html)
 
-**Última actualización: 22 de diciembre de 2026**
+**Última actualización: 28 de diciembre de 2026**
 
 Orbit (en la App Store aparece como **Orbit Dashboard**) es una app independiente de
 panel personal. Esta política explica qué hace y qué no hace la app con tu información.
