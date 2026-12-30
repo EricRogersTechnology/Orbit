@@ -2,7 +2,7 @@
 
 [English](https://ericrogerstechnology.com/Orbit/PRIVACY.html)
 
-**Última actualización: 28 de diciembre de 2026**
+**Última actualización: 30 de diciembre de 2026**
 
 Orbit (en la App Store aparece como **Orbit Dashboard**) es una app independiente de
 panel personal. Esta política explica qué hace y qué no hace la app con tu información.
@@ -132,8 +132,12 @@ tu dispositivo:
 - **Noticias / RSS** — las fuentes que añadas, y sus artículos e imágenes. Cuando buscas
   fuentes, las palabras de tu búsqueda se envían a **Feedly** (`feedly.com`). No se usa
   ninguna cuenta de Feedly.
-- **Bolsa** — cotizaciones y búsqueda de símbolos de Yahoo Finance
-  (`query1.finance.yahoo.com`).
+- **Finanzas** — precios, precios pasados, búsqueda de símbolos y titulares sobre un símbolo de
+  Yahoo Finance (`query1.finance.yahoo.com`), que ve los símbolos que consultas. Los titulares
+  económicos vienen de CNBC y MarketWatch. La deuda nacional viene del Tesoro de EE. UU.
+  (`api.fiscaldata.treasury.gov`), que ve las fechas que consultas. Lo que escribes en la Cartera (acciones y precios
+  pagados) se guarda en tus dispositivos y en tu propio iCloud. Esas cantidades nunca se envían a
+  ninguno de ellos.
 - **Precios de la gasolina** — si escribes un código postal en la sección Auto, Orbit pide a
   **AAA** (`gasprices.aaa.com`) el promedio de tu estado. Solo se envía el estado, nunca el
   código postal.
@@ -163,7 +167,7 @@ día aparecen en un borrador solo si permites el acceso a Fotos, y solo se enví
 Tú eliges qué incluye un borrador y puedes desactivar cualquier línea antes de enviarlo. Puede
 incluir tus propias palabras, eventos del calendario, recordatorios terminados, personas,
 viajes, notas, proyectos, cuentas regresivas, el tiempo, noticias y tu resumen de Orbit. **La
-información de salud, el correo, las ventas de apps, la bolsa, el salario y la jubilación
+información de salud, el correo, las ventas de apps, las finanzas, el salario y la jubilación
 quedan fuera a menos que los actives.** Si lo haces, un borrador puede mostrar lo que elegiste
 de Apple Salud, y los nombres de medicamentos solo si también los activas. Orbit comparte
 información de salud de esta forma solo cuando tú lo pides, y nunca con fines publicitarios.
@@ -171,6 +175,8 @@ información de salud de esta forma solo cuando tú lo pides, y nunca con fines 
 Los títulos y las notas que sugiere Orbit se escriben **en tu dispositivo**. Apple
 Intelligence, cuando está disponible, ayuda a elegir el título. El texto
 de tu día no se envía al desarrollador ni a ningún servicio de IA.
+
+Tu cartera nunca se añade a un borrador.
 
 Lo que la app de diario hace con una entrada, incluida la sincronización, se rige por la
 [política de privacidad de Day One](https://dayoneapp.com/privacy-policy/) o la
@@ -186,7 +192,7 @@ En resumen, Orbit se conecta con:
 2. **Tu proveedor de correo** — directamente, solo si conectas una cuenta, junto con las
    imágenes y los enlaces para cancelar suscripciones de tus mensajes.
 3. **Open-Meteo** — para el tiempo, solo si lo usas.
-4. **Yahoo Finance, AAA, Feedly y App Store Connect** — solo si usas esas funciones.
+4. **Yahoo Finance, CNBC, MarketWatch, el Tesoro de EE. UU., AAA, Feedly y App Store Connect** — solo si usas esas funciones.
 5. **Las fuentes RSS que hayas añadido y los enlaces que guardes en Conocimiento.**
 
 Los enlaces que tocas se abren en tu navegador o en otra app. No se envía ningún dato al
