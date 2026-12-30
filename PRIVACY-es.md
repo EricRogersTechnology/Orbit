@@ -134,7 +134,8 @@ tu dispositivo:
   ninguna cuenta de Feedly.
 - **Finanzas** — precios, precios pasados, búsqueda de símbolos y titulares sobre un símbolo de
   Yahoo Finance (`query1.finance.yahoo.com`), que ve los símbolos que consultas. Los titulares
-  económicos vienen de CNBC y MarketWatch. Lo que escribes en la Cartera (acciones y precios
+  económicos vienen de CNBC y MarketWatch. La deuda nacional viene del Tesoro de EE. UU.
+  (`api.fiscaldata.treasury.gov`), que ve las fechas que consultas. Lo que escribes en la Cartera (acciones y precios
   pagados) se guarda en tus dispositivos y en tu propio iCloud. Esas cantidades nunca se envían a
   ninguno de ellos.
 - **Precios de la gasolina** — si escribes un código postal en la sección Auto, Orbit pide a
@@ -191,7 +192,7 @@ En resumen, Orbit se conecta con:
 2. **Tu proveedor de correo** — directamente, solo si conectas una cuenta, junto con las
    imágenes y los enlaces para cancelar suscripciones de tus mensajes.
 3. **Open-Meteo** — para el tiempo, solo si lo usas.
-4. **Yahoo Finance, CNBC, MarketWatch, AAA, Feedly y App Store Connect** — solo si usas esas funciones.
+4. **Yahoo Finance, CNBC, MarketWatch, el Tesoro de EE. UU., AAA, Feedly y App Store Connect** — solo si usas esas funciones.
 5. **Las fuentes RSS que hayas añadido y los enlaces que guardes en Conocimiento.**
 
 Los enlaces que tocas se abren en tu navegador o en otra app. No se envía ningún dato al

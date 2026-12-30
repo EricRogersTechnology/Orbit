@@ -127,7 +127,8 @@ device:
   for feeds, your search words go to **Feedly** (`feedly.com`). No Feedly account is used.
 - **Finance** — prices, past prices, symbol search and headlines about a symbol from Yahoo
   Finance (`query1.finance.yahoo.com`), which sees the symbols you look at. Business headlines
-  come from CNBC and MarketWatch. What you enter in Portfolio (shares and prices paid) is kept
+  come from CNBC and MarketWatch. The national debt comes from the U.S. Treasury
+  (`api.fiscaldata.treasury.gov`), which sees the dates you ask about. What you enter in Portfolio (shares and prices paid) is kept
   on your devices and in your own iCloud. The amounts are never sent to any of them.
 - **Gas prices** — if you enter a ZIP code in the Auto section, Orbit asks **AAA**
   (`gasprices.aaa.com`) for your state's average. Only the state is sent, never the ZIP code.
@@ -179,7 +180,7 @@ To summarise, Orbit contacts:
 2. **Your mail provider** — directly, only if you connect an account, along with images and
    unsubscribe links in your messages.
 3. **Open-Meteo** — for weather, only if you use it.
-4. **Yahoo Finance, CNBC, MarketWatch, AAA, Feedly and App Store Connect** — only if you use those features.
+4. **Yahoo Finance, CNBC, MarketWatch, the U.S. Treasury, AAA, Feedly and App Store Connect** — only if you use those features.
 5. **RSS feeds you have added, and links you save to Knowledge.**
 
 Links you tap open in your browser or another app. No data is sent to the developer or to
