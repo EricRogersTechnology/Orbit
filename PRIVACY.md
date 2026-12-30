@@ -125,7 +125,10 @@ device:
 
 - **News / RSS** — the feeds you add, and the articles and images in them. When you search
   for feeds, your search words go to **Feedly** (`feedly.com`). No Feedly account is used.
-- **Stocks** — quotes and symbol search from Yahoo Finance (`query1.finance.yahoo.com`).
+- **Finance** — prices, past prices, symbol search and headlines about a symbol from Yahoo
+  Finance (`query1.finance.yahoo.com`), which sees the symbols you look at. Business headlines
+  come from CNBC and MarketWatch. What you enter in Portfolio (shares and prices paid) is kept
+  on your devices and in your own iCloud. The amounts are never sent to any of them.
 - **Gas prices** — if you enter a ZIP code in the Auto section, Orbit asks **AAA**
   (`gasprices.aaa.com`) for your state's average. Only the state is sent, never the ZIP code.
 - **Knowledge** — when you save a link, Orbit fetches that page from its website. For a
@@ -152,13 +155,15 @@ Photos, and only the ones you pick are sent.
 You choose what a draft includes and can switch off any line before you send. It can include
 your own words, calendar events, finished reminders, people, trips, notes, projects,
 countdowns, the weather, news and your Orbit briefing. **Health information, mail, app sales,
-stocks, pay and retirement details are left out unless you turn them on.** If you do, a draft
+finance, pay and retirement details are left out unless you turn them on.** If you do, a draft
 can show what you chose from Apple Health, and medication names only if you turn those on too.
 Orbit shares health information this way only at your request, and never for advertising.
 
 The titles and notes Orbit suggests are written **on your device**. Apple Intelligence, where it is
 available, helps choose a title. The text of
 your day is not sent to the developer or to an AI service.
+
+Your portfolio is never added to a draft.
 
 What the journal app does with an entry, including syncing it, is covered by
 [Day One's privacy policy](https://dayoneapp.com/privacy-policy/) or
@@ -174,7 +179,7 @@ To summarise, Orbit contacts:
 2. **Your mail provider** — directly, only if you connect an account, along with images and
    unsubscribe links in your messages.
 3. **Open-Meteo** — for weather, only if you use it.
-4. **Yahoo Finance, AAA, Feedly and App Store Connect** — only if you use those features.
+4. **Yahoo Finance, CNBC, MarketWatch, AAA, Feedly and App Store Connect** — only if you use those features.
 5. **RSS feeds you have added, and links you save to Knowledge.**
 
 Links you tap open in your browser or another app. No data is sent to the developer or to
